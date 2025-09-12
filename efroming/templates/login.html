@@ -1,0 +1,40 @@
+{% extends "nav.html" %}
+
+{% block content %}
+{% load static %}
+     
+      <!--  footer -->
+      <footer id="contact">
+         <div class="footer">
+            <div class="container">
+               <div class="row">
+                  <div class="col-md-4">
+                     <div class="titlepage">
+                        <h2>login </h2>
+                        
+                     </div>
+                  </div>
+                  <div class="col-md-12">
+                     <form id="request" class="main_form" method="post">
+                        {%csrf_token%}
+                        <div class="row">
+                           <div class="col-md-7">
+                              <input class="contactus" placeholder="username" type="type" name="username"> 
+                           </div>
+                           <div class="col-md-7">
+                              <input class="contactus" placeholder="password" type="password" name="password"> 
+                           </div>
+                        </div>
+                        <div class="col-md-8">
+                           <button class="submit">submit</button>
+                        </div>
+                     </form>
+                     
+                           
+                           
+           
+      <!-- end footer -->
+      {% for i in messages %}
+      <script>alert("{{i}}")</script>
+      {% endfor %}
+      {%endblock%}
